@@ -229,7 +229,3 @@ Login says "Incorrect password" for admin/store1
     -> Make sure sql/schema.sql ran successfully with no errors - the
        demo accounts' password hashes are pre-generated to match
        Admin@123 and Store@123 exactly using this app's own hashing logic.
-
-================================================================================
-Good luck with your presentation!
-================================================================================
