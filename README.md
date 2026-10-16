@@ -231,5 +231,3 @@ Login says "Incorrect password" for admin/store1
        Admin@123 and Store@123 exactly using this app's own hashing logic.
 
 ================================================================================
-Good luck with your presentation!
-================================================================================
